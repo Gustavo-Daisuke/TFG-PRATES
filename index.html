@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TFG Prates Engenharia · Segurança do Trabalho</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;900&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-row">
+    <div class="brand">
+      <!-- BRASÃO DA EMPRESA (posição 1 — cabeçalho) -->
+      <!-- Para usar sua logo: troque o "src" abaixo pelo caminho do arquivo, ex.: src="brasao-tfg-prates.png" -->
+      <div class="brand-mark" id="brandMarkHeader">
+        <img src="brasaotfg.png" alt="Brasão da TFG Prates Engenharia"
+             onload="this.parentElement.classList.add('has-logo')"
+             onerror="this.remove()">
+        <span class="brand-mark__fallback">BRASÃO<br>AQUI</span>
+      </div>
+      <div class="brand-name">TFG PRATES<span>ENGENHARIA DE SEGURANÇA DO TRABALHO</span></div>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span>
+    </button>
+
+    <nav class="primary-nav" id="primaryNav">
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <a class="btn btn-whats" href="https://wa.me/11981039536?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20falar%20sobre%20servi%C3%A7os%20de%20seguran%C3%A7a%20do%20trabalho."
+       target="_blank" rel="noopener">
+      <svg class="icon-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l1.4-4.2A8 8 0 1 1 9 18.5z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <span class="crosshair tl"></span><span class="crosshair tr"></span>
+  <span class="crosshair bl"></span><span class="crosshair br"></span>
+  <div class="wrap hero-inner">
+    <div class="eyebrow" style="color:var(--sky-line);">
+      <span style="width:26px;height:1px;background:var(--sky-line);display:inline-block;"></span>
+      Engenharia de segurança do trabalho
+    </div>
+    <h1>Documentação e conformidade sem complicação.</h1>
+    <p class="hero-sub">A TFG Prates Engenharia cuida das NRs, ASOs, contratos e fichas de EPI da sua empresa — organizados, atualizados e prontos para qualquer fiscalização.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-whats" href="https://wa.me/11981039536?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20falar%20sobre%20servi%C3%A7os%20de%20seguran%C3%A7a%20do%20trabalho." target="_blank" rel="noopener">
+        <svg class="icon-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l1.4-4.2A8 8 0 1 1 9 18.5z"/></svg>
+        Falar no WhatsApp
+      </a>
+      <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
+    </div>
+    <div class="hero-tags">
+      <span>NR-01 · GRO/PGR</span>
+      <span>NR-06 · EPI</span>
+      <span>NR-07 · PCMSO / ASO</span>
+      <span>NR-10 · ELETRICIDADE</span>
+      <span>NR-12 · MÁQUINAS</span>
+      <span>NR-33 · ESPAÇOS CONFINADOS</span>
+      <span>NR-35 · ALTURA</span>
+    </div>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">O que fazemos</div>
+      <h2>Serviços</h2>
+      <p>Cada linha abaixo é um serviço que sai pronto para arquivo ou fiscalização — com o código da norma correspondente, quando aplicável.</p>
+    </div>
+
+    <div class="dossier reveal">
+      <div class="dossier-head">
+        <span>Dossiê técnico · TFG Prates Engenharia</span>
+        <span>Atualizado conforme NRs vigentes</span>
+      </div>
+      <div class="table-scroll">
+        <table class="services">
+          <thead>
+            <tr>
+              <th style="width:170px;">Código / Norma</th>
+              <th style="width:220px;">Serviço</th>
+              <th>O que inclui</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="code-cell">NR-01 · GRO/PGR</td>
+              <td class="service-cell">Gerenciamento de Riscos</td>
+              <td>Levantamento, avaliação e Programa de Gerenciamento de Riscos ocupacionais da empresa.</td>
+            </tr>
+            <tr>
+              <td class="code-cell">NR-07</td>
+              <td class="service-cell">ASO</td>
+              <td>Emissão, controle e arquivo dos Atestados de Saúde Ocupacional — admissional, periódico e demissional.</td>
+            </tr>
+            <tr>
+              <td class="code-cell">NR-06</td>
+              <td class="service-cell">Ficha de EPI</td>
+              <td>Emissão e controle das fichas de entrega e troca de Equipamento de Proteção Individual.</td>
+            </tr>
+            <tr>
+              <td class="code-cell">—</td>
+              <td class="service-cell">Contratos</td>
+              <td>Elaboração e gestão de contratos de prestação de serviços em segurança do trabalho.</td>
+            </tr>
+            <tr>
+              <td class="code-cell">NR-10</td>
+              <td class="service-cell">Segurança em Eletricidade</td>
+              <td>Laudos, adequação de instalações e treinamento para serviços com eletricidade.</td>
+            </tr>
+            <tr>
+              <td class="code-cell">NR-12</td>
+              <td class="service-cell">Máquinas e Equipamentos</td>
+              <td>Inventário, análise de risco e adequação de máquinas conforme a norma.</td>
+            </tr>
+            <tr>
+              <td class="code-cell">NR-33</td>
+              <td class="service-cell">Espaços Confinados</td>
+              <td>Permissão de entrada e trabalho, monitoramento e treinamento das equipes.</td>
+            </tr>
+            <tr>
+              <td class="code-cell">NR-35</td>
+              <td class="service-cell">Trabalho em Altura</td>
+              <td>Análise de risco, procedimentos e treinamento/reciclagem das equipes.</td>
+            </tr>
+            <tr>
+              <td class="code-cell">—</td>
+              <td class="service-cell">Laudos Técnicos</td>
+              <td>Insalubridade, periculosidade e ergonomia.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sobre" class="band-fog">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <div class="eyebrow">Sobre</div>
+      <h2 style="margin-bottom:20px;">A TFG Prates Engenharia</h2>
+      <div class="about-copy">
+        <p>Atuamos na engenharia de segurança do trabalho, cuidando da parte técnica e documental que toda empresa precisa ter em dia: normas regulamentadoras, atestados, fichas e contratos.</p>
+        <p><!-- Edite este parágrafo com a história, tempo de atuação e diferenciais reais da empresa --> O objetivo é simples: manter tudo organizado e correto, para que a fiscalização nunca seja um problema.</p>
+      </div>
+    </div>
+    <ul class="feature-list reveal">
+      <li>
+        <span class="feature-num">1</span>
+        <div>
+          <h3>Conformidade com as NRs</h3>
+          <p>Serviços alinhados às Normas Regulamentadoras vigentes, sem atalhos.</p>
+        </div>
+      </li>
+      <li>
+        <span class="feature-num">2</span>
+        <div>
+          <h3>Documentação organizada</h3>
+          <p>ASOs, fichas de EPI e laudos centralizados e sempre à mão.</p>
+        </div>
+      </li>
+      <li>
+        <span class="feature-num">3</span>
+        <div>
+          <h3>Atendimento direto</h3>
+          <p>Fale direto com a equipe responsável pelo WhatsApp, sem intermediários.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="contato" class="contact">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <div class="eyebrow" style="color:var(--sky-line);">
+        <span style="width:26px;height:1px;background:var(--sky-line);display:inline-block;"></span>
+        Contato
+      </div>
+      <h2>Vamos organizar a segurança do trabalho da sua empresa.</h2>
+      <div class="contact-copy">
+        <p>Chame no WhatsApp e conte o que sua empresa precisa — NRs, ASO, EPI, contrato ou laudo técnico.</p>
+      </div>
+      <a class="btn btn-whats" style="background:var(--paper); color:var(--blueprint-navy);" href="https://wa.me/11981039536?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20falar%20sobre%20servi%C3%A7os%20de%20seguran%C3%A7a%20do%20trabalho." target="_blank" rel="noopener">
+        <svg class="icon-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l1.4-4.2A8 8 0 1 1 9 18.5z"/></svg>
+        Falar no WhatsApp
+      </a>
+      <div class="contact-details" style="margin-top:30px;">
+        <!-- Edite os dados abaixo -->
+        <div><b>WhatsApp:</b> (11) 98103-9536</div>
+        <div><b>E-mail:</b> tfg.engenharia@gmail.com</div>
+        <div><b>Atendimento:</b> Seg. a Sex., 8h às 18h</div>
+      </div>
+    </div>
+
+    <!-- BRASÃO DA EMPRESA (posição 2 — selo de responsabilidade técnica) -->
+    <div class="seal reveal" aria-hidden="true">
+      <svg viewBox="0 0 200 200">
+        <circle cx="100" cy="100" r="94" fill="none" stroke="#4C6E88" stroke-width="1"/>
+        <circle cx="100" cy="100" r="80" fill="none" stroke="#4C6E88" stroke-width="1" stroke-dasharray="2 4"/>
+        <g class="seal-ring-text">
+          <defs>
+            <path id="sealCircle" d="M100,100 m-70,0 a70,70 0 1,1 140,0 a70,70 0 1,1 -140,0"/>
+          </defs>
+          <text fill="#9FB6C8" font-family="IBM Plex Mono, monospace" font-size="8.6" letter-spacing="2">
+            <textPath href="#sealCircle" startOffset="0%">TFG PRATES ENGENHARIA · SEGURANÇA DO TRABALHO · TFG PRATES ENGENHARIA ·</textPath>
+          </text>
+        </g>
+        <!-- BRASÃO DA EMPRESA — troque "brasao-tfg-prates.png" pelo caminho do seu arquivo -->
+        <defs>
+          <clipPath id="brasaoClip">
+            <circle cx="100" cy="100" r="46"/>
+          </clipPath>
+        </defs>
+        <circle cx="100" cy="100" r="46" fill="#0E2338" stroke="#2F6690" stroke-width="1"/>
+        <image href="brasaotfg.png" x="54" y="54" width="92" height="92"
+               clip-path="url(#brasaoClip)" preserveAspectRatio="xMidYMid slice"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-row">
+      <div class="footer-brand">
+        <!-- BRASÃO DA EMPRESA (posição 3 — rodapé) -->
+        <div class="brand-mark brand-mark--sm" id="brandMarkFooter">
+          <img src="brasaotfg.png" alt="Brasão da TFG Prates Engenharia"
+               onload="this.parentElement.classList.add('has-logo')"
+               onerror="this.remove()">
+          <span class="brand-mark__fallback">TFG</span>
+        </div>
+        <span>TFG PRATES ENGENHARIA</span>
+      </div>
+      <div class="footer-links">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+    <div class="footer-fine">
+      <span>© <span id="year"></span> TFG Prates Engenharia — Engenharia de Segurança do Trabalho</span>
+      <span>Responsável Técnico: Fabiano Prates de Jesus · CREA nº507027621</span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab-whats" href="https://wa.me/11981036536?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20falar%20sobre%20servi%C3%A7os%20de%20seguran%C3%A7a%20do%20trabalho." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l1.4-4.2A8 8 0 1 1 9 18.5z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
